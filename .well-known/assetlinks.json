@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.lingofire.app",
+      "sha256_cert_fingerprints": [
+        "1A:FA:41:EE:C2:08:5B:C3:AE:2B:20:86:E0:DA:27:CB:E2:52:37:4E:6F:EA:5B:2E:89:83:D2:12:B8:80:54:78"
+      ]
+    }
+  }
+]
